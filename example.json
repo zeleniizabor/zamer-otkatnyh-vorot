@@ -1,0 +1,15 @@
+{
+  "units": "m",
+  "opening_bottom_middle_top": [
+    4,
+    4,
+    4
+  ],
+  "counterweight": 2,
+  "free_length_left": 6.4,
+  "free_length_right": 4.8,
+  "expected_frame_length": 6,
+  "remaining_left": 0.4,
+  "remaining_right": -1.2,
+  "installation_margin_included": false
+}
